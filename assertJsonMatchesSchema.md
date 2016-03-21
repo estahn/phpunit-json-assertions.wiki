@@ -1,4 +1,18 @@
-## Usage
+Asserts that json content is valid according to the provided schema.
+
+```php
+    /**
+     * Asserts that json content is valid according to the provided schema file.
+     *
+     * Example:
+     *
+     *   static::assertJsonMatchesSchema('./schema.json', json_decode('{"foo":1}'))
+     *
+     * @param string       $schema  Path to the schema file
+     * @param array|object $content JSON array or object
+     */
+    public static function assertJsonMatchesSchema($schema, $content)
+```
 
 ## Simple example
 The JSON document shows a blog entry with a number of attributes.
