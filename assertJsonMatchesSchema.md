@@ -18,7 +18,7 @@ Asserts that json content is valid according to the provided schema.
 The JSON document shows a blog entry with a number of attributes.
 
 The JSON schema should validate:
-* Has attributes `id`, `title`, `created_at`, `tags`, `_links`.
+* Has attributes `id`, `title`, `created_at`, `tags`.
 * Has **only** attributes defined above (fail on non specified attributes)
 * Attribute should have the correct type
   * `id` is _integer_
