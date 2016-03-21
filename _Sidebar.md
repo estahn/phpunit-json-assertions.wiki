@@ -3,6 +3,6 @@
   * [[Simple Example|assertJsonMatchesSchema#simple-example]]
   * [[Advanced Example|assertJsonMatchesSchema#advanced-example]]
 
-** Built-in Schemas **
+**Built-in Schemas**
   * Available
   * Contribute
