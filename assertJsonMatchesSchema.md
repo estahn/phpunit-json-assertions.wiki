@@ -99,6 +99,9 @@ Failed asserting that false is true.
 
 ## Advanced example
 
-![](http://yuml.me/diagram/scruffy;dir:LR/class/%5BCustomer%5D-%3E%5BWishlist%5D,%20%5BWishlist%5D-%3E%5BWishlistItem%5D,%20%5BWishlistItem%5D-%3E%5BProduct%5D,%20%5BCustomer%5D-%3E%5BOrder%5D,%20%5BOrder%5D-%3E%5BLineItem%5D,%20%5BLineItem%5D-%3E%5BProduct%5D.png)
+The advanced example mainly focuses on schema normalization in order to increase maintainability.
 
-### Normalize your schema
+A simple overview of the entities we will be using:
+
+![](http://yuml.me/diagram/scruffy/class/[Customer]-%3E[Order],%20[Order]-%3E[LineItem],%20[LineItem]-%3E[Product])
+
